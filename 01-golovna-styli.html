@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<title>Ікебана — Вибір стилю</title>
+<style>
+  body { margin: 0; font-family: Georgia, "Times New Roman", serif; background: #F6F1E9; color: #262120; }
+  header { background: #FFFDF9; border-bottom: 1px solid #E2D9CC; padding: 18px 44px; display: flex; justify-content: space-between; align-items: center; }
+  .logo { font-size: 21px; font-weight: bold; color: #3A2E39; letter-spacing: 0.5px; }
+  .logo span { color: #B85D6E; font-weight: normal; margin-right: 8px; }
+  .nav a { margin-left: 26px; color: #5C524E; text-decoration: none; font-family: Arial, sans-serif; font-size: 14px; }
+  .nav a.active { color: #B85D6E; font-weight: bold; }
+  .container { max-width: 1120px; margin: 0 auto; padding: 30px 44px; }
+  .breadcrumbs { font-family: Arial, sans-serif; font-size: 13px; color: #7C706A; margin-bottom: 18px; }
+  h1 { font-size: 32px; margin: 0 0 8px; color: #2B2424; }
+  .subtitle { font-family: Arial, sans-serif; color: #5C524E; margin: 0 0 28px; font-size: 15px; }
+  .grid { display: flex; gap: 24px; }
+  .card { background: #FFFDF9; border: 1px solid #E2D9CC; border-radius: 14px; padding: 26px; flex: 1; }
+  .card.active { border: 2px solid #B85D6E; }
+  .preview { height: 185px; background: #F3EAE8; border-radius: 10px; display: flex; flex-direction: column; align-items: center; justify-content: center; font-family: Arial, sans-serif; font-size: 14px; color: #5C4B4F; margin-bottom: 18px; border: 1px dashed #D1B8BC; }
+  .kanji { font-size: 28px; color: #B85D6E; margin-bottom: 8px; }
+  .badge { display: inline-block; font-family: Arial, sans-serif; background: #F7E8EB; color: #9E4354; font-size: 12px; padding: 5px 12px; border-radius: 20px; margin-bottom: 12px; }
+  .badge-alt { display: inline-block; font-family: Arial, sans-serif; background: #EAEFEB; color: #405947; font-size: 12px; padding: 5px 12px; border-radius: 20px; margin-bottom: 12px; }
+  .card h2 { margin: 0 0 10px; font-size: 22px; }
+  .card p { font-family: Arial, sans-serif; color: #5C524E; font-size: 14px; line-height: 1.55; margin: 0 0 20px; }
+  .btn { display: inline-block; font-family: Arial, sans-serif; background: #B85D6E; color: #FFFFFF; padding: 12px 24px; border-radius: 8px; text-decoration: none; font-size: 14px; font-weight: bold; }
+  .btn-outline { display: inline-block; font-family: Arial, sans-serif; background: #FFFDF9; color: #405947; border: 1px solid #405947; padding: 12px 24px; border-radius: 8px; text-decoration: none; font-size: 14px; font-weight: bold; }
+  .info-bar { margin-top: 26px; font-family: Arial, sans-serif; background: #FFFDF9; border: 1px solid #E2D9CC; border-left: 4px solid #B85D6E; border-radius: 8px; padding: 16px 20px; font-size: 13px; color: #5C524E; }
+</style>
+</head>
+<body>
+  <header>
+    <div class="logo"><span>生花</span>Ikebana Studio</div>
+    <div class="nav">
+      <a class="active" href="#">Головна</a>
+      <a href="#">Каталог</a>
+      <a href="#">Майстерня</a>
+      <a href="#">Довідник</a>
+    </div>
+  </header>
+  <div class="container">
+    <div class="breadcrumbs">Головна / Вибір стилю</div>
+    <h1>Оберіть стиль композиції</h1>
+    <p class="subtitle">Спокійний японський гід зі складання ікебани з перевіркою гармонії гілок сін, сое та хікае.</p>
+    <div class="grid">
+      <div class="card active">
+        <div class="preview">
+          <div class="kanji">盛花</div>
+          <div>Низька чаша Суйбан + кензан (широка основа)</div>
+        </div>
+        <span class="badge">Рекомендовано для новачків</span>
+        <h2>Морібана</h2>
+        <p>Класичний стиль у неглибокій широкій вазі з використанням кензану (тримача для стебел). Ідеальний для вивчення базового трикутника висот.</p>
+        <a class="btn" href="#">Почати складання</a>
+      </div>
+      <div class="card">
+        <div class="preview" style="background: #ECEFE9; border-color: #BCC8BD; color: #405947;">
+          <div class="kanji" style="color: #405947;">投入</div>
+          <div>Висока вузька ваза (вертикальні лінії)</div>
+        </div>
+        <span class="badge-alt">Середній рівень</span>
+        <h2>Нагейре</h2>
+        <p>Природне розташування гілок у високій вазі без кензану. Акцент на динаміці, асиметрії та гнучкості живих ліній.</p>
+        <a class="btn-outline" href="#">Обрати Нагейре</a>
+      </div>
+    </div>
+    <div class="info-bar">
+      <strong>Порада майстра:</strong> У стилі Морібана головна гілка (сін) зазвичай у 1.5–2 рази довша за діаметр та висоту вази.
+    </div>
+  </div>
+</body>
+</html>

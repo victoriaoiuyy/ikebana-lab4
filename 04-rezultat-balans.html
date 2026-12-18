@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<title>Ікебана — Результат</title>
+<style>
+  body { margin: 0; font-family: Georgia, "Times New Roman", serif; background: #F6F1E9; color: #262120; }
+  header { background: #FFFDF9; border-bottom: 1px solid #E2D9CC; padding: 18px 44px; display: flex; justify-content: space-between; align-items: center; }
+  .logo { font-size: 21px; font-weight: bold; color: #3A2E39; letter-spacing: 0.5px; }
+  .logo span { color: #B85D6E; font-weight: normal; margin-right: 8px; }
+  .nav a { margin-left: 26px; color: #5C524E; text-decoration: none; font-family: Arial, sans-serif; font-size: 14px; }
+  .container { max-width: 1120px; margin: 0 auto; padding: 28px 44px; }
+  .breadcrumbs { font-family: Arial, sans-serif; font-size: 13px; color: #7C706A; margin-bottom: 18px; }
+  .grid { display: flex; gap: 24px; }
+  .left { flex: 1.4; background: #FFFDF9; border: 1px solid #E2D9CC; border-radius: 14px; padding: 24px; }
+  .right { flex: 1; background: #FFFDF9; border: 1px solid #E2D9CC; border-radius: 14px; padding: 24px; font-family: Arial, sans-serif; }
+  .result-box { height: 280px; background: #F3EAE8; border: 1px solid #E3C4CB; border-radius: 10px; display: flex; flex-direction: column; align-items: center; justify-content: center; font-family: Arial, sans-serif; color: #7A2F3D; font-size: 14px; }
+  .score { font-family: Georgia, serif; font-size: 46px; font-weight: bold; color: #B85D6E; margin: 0 0 4px; }
+  .stat { border-bottom: 1px solid #EAE2D7; padding: 11px 0; display: flex; justify-content: space-between; font-size: 14px; }
+  .tip { background: #F7E8EB; border-left: 4px solid #B85D6E; padding: 12px 14px; font-size: 13px; color: #5C4B4F; margin: 18px 0; border-radius: 0 6px 6px 0; line-height: 1.45; }
+  .actions { display: flex; gap: 12px; margin-top: 20px; }
+  .btn { flex: 1; text-align: center; background: #B85D6E; color: #FFFFFF; padding: 12px; border-radius: 8px; text-decoration: none; font-size: 14px; font-weight: bold; }
+  .btn-outline { flex: 1; text-align: center; background: #FFFDF9; color: #405947; border: 1px solid #405947; padding: 12px; border-radius: 8px; text-decoration: none; font-size: 14px; font-weight: bold; }
+</style>
+</head>
+<body>
+  <header>
+    <div class="logo"><span>生花</span>Ikebana Studio</div>
+    <div class="nav">
+      <a href="#">Головна</a>
+      <a href="#">Каталог</a>
+      <a href="#">Майстерня</a>
+      <a href="#">Довідник</a>
+    </div>
+  </header>
+  <div class="container">
+    <div class="breadcrumbs">Головна / Морібана / Майстерня / Перевірка балансу</div>
+    <div class="grid">
+      <div class="left">
+        <h2 style="margin: 0 0 14px; font-size: 21px;">Ваша композиція (сітка пропорцій)</h2>
+        <div class="result-box">
+          <div style="font-size: 26px; margin-bottom: 10px;">桜 • 葉 • 菊</div>
+          <div>Сін: 36 см (100%) &nbsp;|&nbsp; Сое: 27 см (75%) &nbsp;|&nbsp; Хікае: 18 см (50%)</div>
+          <div style="margin-top: 12px; font-weight: bold;">Трикутник балансу дотримано ✓</div>
+        </div>
+      </div>
+      <div class="right">
+        <div class="score">92%</div>
+        <div style="color: #5C524E; font-size: 14px; margin-bottom: 16px;">Відповідність канонам стилю Морібана</div>
+        <div class="stat"><span>Пропорція сін / сое</span><strong style="color: #405947;">Ідеально</strong></div>
+        <div class="stat"><span>Пропорція сое / хікае</span><strong style="color: #405947;">Ідеально</strong></div>
+        <div class="stat"><span>Перекриття кензану</span><strong style="color: #9E4354;">Потрібен ще 1 лист</strong></div>
+        <div class="tip">
+          <strong>Порада:</strong> Трохи нахиліть лист аспідистри вперед, щоб повністю приховати металеву основу кензану.
+        </div>
+        <div class="actions">
+          <a class="btn-outline" href="#">← До майстерні</a>
+          <a class="btn" href="#">Нова композиція</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

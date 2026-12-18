@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<title>Ікебана — Каталог рослин</title>
+<style>
+  body { margin: 0; font-family: Georgia, "Times New Roman", serif; background: #F6F1E9; color: #262120; }
+  header { background: #FFFDF9; border-bottom: 1px solid #E2D9CC; padding: 18px 44px; display: flex; justify-content: space-between; align-items: center; }
+  .logo { font-size: 21px; font-weight: bold; color: #3A2E39; letter-spacing: 0.5px; }
+  .logo span { color: #B85D6E; font-weight: normal; margin-right: 8px; }
+  .nav a { margin-left: 26px; color: #5C524E; text-decoration: none; font-family: Arial, sans-serif; font-size: 14px; }
+  .nav a.active { color: #B85D6E; font-weight: bold; }
+  .container { max-width: 1120px; margin: 0 auto; padding: 28px 44px; }
+  .breadcrumbs { font-family: Arial, sans-serif; font-size: 13px; color: #7C706A; margin-bottom: 18px; }
+  .top-row { display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; }
+  h1 { font-size: 28px; margin: 0; }
+  .counter { font-family: Arial, sans-serif; font-size: 14px; color: #9E4354; font-weight: bold; background: #F7E8EB; padding: 6px 14px; border-radius: 20px; }
+  .filters { font-family: Arial, sans-serif; background: #FFFDF9; border: 1px solid #E2D9CC; border-radius: 10px; padding: 14px 18px; display: flex; gap: 12px; align-items: center; margin-bottom: 22px; }
+  .input { flex: 1; padding: 10px 14px; border: 1px solid #D5CBC0; border-radius: 6px; font-size: 14px; color: #7C706A; background: #FCF9F4; }
+  .select { padding: 10px 14px; border: 1px solid #D5CBC0; border-radius: 6px; font-size: 14px; background: #FFFDF9; color: #262120; }
+  .grid { display: flex; gap: 18px; }
+  .item { background: #FFFDF9; border: 1px solid #E2D9CC; border-radius: 12px; padding: 16px; flex: 1; }
+  .item.selected { border: 2px solid #B85D6E; }
+  .img-box { height: 120px; background: #F3EAE8; border-radius: 8px; margin-bottom: 12px; display: flex; align-items: center; justify-content: center; font-family: Arial, sans-serif; font-size: 13px; color: #5C4B4F; }
+  .tag { font-family: Arial, sans-serif; font-size: 11px; color: #9E4354; font-weight: bold; text-transform: uppercase; letter-spacing: 0.4px; }
+  .item h3 { margin: 6px 0; font-size: 17px; }
+  .item p { font-family: Arial, sans-serif; margin: 0 0 14px; font-size: 13px; color: #5C524E; line-height: 1.45; }
+  .btn-sm { display: inline-block; font-family: Arial, sans-serif; padding: 8px 14px; border-radius: 6px; font-size: 13px; background: #F7E8EB; color: #9E4354; font-weight: bold; text-decoration: none; }
+  .btn-sm-idle { display: inline-block; font-family: Arial, sans-serif; padding: 8px 14px; border-radius: 6px; font-size: 13px; background: #EFECE6; color: #262120; font-weight: bold; text-decoration: none; }
+  .btn-primary { display: inline-block; font-family: Arial, sans-serif; padding: 12px 24px; border-radius: 8px; font-size: 14px; background: #B85D6E; color: #FFFFFF; font-weight: bold; text-decoration: none; }
+  .footer-bar { margin-top: 24px; font-family: Arial, sans-serif; background: #FFFDF9; border: 1px solid #E2D9CC; border-radius: 10px; padding: 16px 20px; display: flex; justify-content: space-between; align-items: center; }
+</style>
+</head>
+<body>
+  <header>
+    <div class="logo"><span>生花</span>Ikebana Studio</div>
+    <div class="nav">
+      <a href="#">Головна</a>
+      <a class="active" href="#">Каталог</a>
+      <a href="#">Майстерня</a>
+      <a href="#">Довідник</a>
+    </div>
+  </header>
+  <div class="container">
+    <div class="breadcrumbs">Головна / Стиль: Морібана / Каталог рослин</div>
+    <div class="top-row">
+      <h1>Оберіть матеріали для композиції</h1>
+      <div class="counter">Обрано елементів: 3 / 5</div>
+    </div>
+    <div class="filters">
+      <div class="input">Пошук за назвою (сакура, хризантема, бамбук)...</div>
+      <div class="select">Тип: Усі рослини ⌄</div>
+      <div class="select">Колір: Будь-який ⌄</div>
+      <div class="select">Сортування: Популярні ⌄</div>
+    </div>
+    <div class="grid">
+      <div class="item selected">
+        <div class="img-box">Гілка сакури (цвіт)</div>
+        <div class="tag">Гілка — основа сін</div>
+        <h3>Гілка сакури</h3>
+        <p>Довжина 45 см. М'який вигин створює весняну динаміку.</p>
+        <a class="btn-sm" href="#">✓ Додано</a>
+      </div>
+      <div class="item selected">
+        <div class="img-box">Біла хризантема</div>
+        <div class="tag">Квітка — акцент хікае</div>
+        <h3>Біла хризантема</h3>
+        <p>Класичний символ чистоти для нижнього рівня композиції.</p>
+        <a class="btn-sm" href="#">✓ Додано</a>
+      </div>
+      <div class="item selected">
+        <div class="img-box" style="background: #ECEFE9; color: #405947;">Лист аспідистри</div>
+        <div class="tag" style="color: #405947;">Зелень — підтримка сое</div>
+        <h3>Лист аспідистри</h3>
+        <p>Прикриває кензан та додає спокійної рівноваги.</p>
+        <a class="btn-sm" style="background: #EAEFEB; color: #405947;" href="#">✓ Додано</a>
+      </div>
+      <div class="item">
+        <div class="img-box" style="background: #ECEFE9; color: #405947;">Стебло бамбука</div>
+        <div class="tag" style="color: #405947;">Гілка — основа сін</div>
+        <h3>Зелений бамбук</h3>
+        <p>Пряма вертикальна лінія для строгої симетрії та ритму.</p>
+        <a class="btn-sm-idle" href="#">+ Додати</a>
+      </div>
+    </div>
+    <div class="footer-bar">
+      <div style="font-size: 14px; color: #5C524E;">Обрана ваза: <strong>Керамічна чаша Суйбан (28 см)</strong> + кензан</div>
+      <a class="btn-primary" href="#">Перейти до майстерні →</a>
+    </div>
+  </div>
+</body>
+</html>
